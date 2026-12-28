@@ -1,0 +1,18 @@
+Stella Music Player
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This project is licensed under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
+
+You may copy, distribute, and modify this software under the terms of the GNU General Public License
+version 3 (or, at your option, any later version) as published by the Free Software Foundation.
+Any distributed modifications or derivative works must also be released under the same GPLv3 license
+with source code made available.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+The complete official license text is available at:
+https://www.gnu.org/licenses/gpl-3.0.en.html
+
+(Tip: On GitHub, you can replace this file via "Add file -> Create new file -> LICENSE -> Choose a license template -> GNU GPLv3"
+to enable GitHub's automatic license detection badge.)
